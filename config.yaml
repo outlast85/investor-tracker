@@ -1,0 +1,74 @@
+discovery:
+  delays:
+    between_pages:
+    - 2
+    - 5
+    between_sources:
+    - 5
+    - 15
+  enabled: true
+  linkedin_lookup:
+    daily_limit: 50
+    delay_max: 8
+    delay_min: 3
+  sources:
+    accelerators:
+      enabled: true
+    angellist:
+      enabled: true
+    crunchbase:
+      enabled: true
+    curated_lists:
+      enabled: true
+    events:
+      enabled: true
+    news_en:
+      enabled: true
+    news_he:
+      enabled: true
+    snc:
+      enabled: true
+    vc_team_pages:
+      enabled: true
+founder:
+  background: ''
+  expertise: []
+  linkedin_url: ''
+  name: ''
+  role: ''
+investor_preferences:
+  geography: Israel
+  industries:
+  - AI/ML
+  - B2B SaaS
+  stage_focus:
+  - pre-seed
+  - seed
+  types:
+  - angel
+  - vc
+  - micro-vc
+knowledgebase_dir: knowlagebase
+language: hebrew
+linkedin:
+  daily_connection_limit: 20
+  daily_message_limit: 30
+  max_delay_seconds: 120
+  min_delay_seconds: 30
+llm:
+  model: ''
+  provider: openai
+scoring_weights:
+  activity_level: 0.15
+  geography: 0.15
+  industry_alignment: 0.2
+  past_investments: 0.15
+  portfolio_similarity: 0.15
+  stage_alignment: 0.2
+startup:
+  description: ''
+  funding_stage: ''
+  industry: ''
+  name: ''
+  pitch_deck_path: ''
+  pitch_summary: ''
